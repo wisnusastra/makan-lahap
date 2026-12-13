@@ -6,8 +6,8 @@ Landing page mobile-first bergaya Link-in-Bio untuk **Makan Lahap**, lengkap den
 - **Formulir Pesan Cepat:** Pilih menu & jumlah porsi, otomatis membuat format pesan WhatsApp siap kirim ke `0896 6460 1395`
 
 ## Link Live
-- **GitHub Pages:** https://wisnusastra.github.io/makan-lahap/
-- **Deploy ke Vercel (opsional, untuk URL `.vercel.app`):** [Import repo ini di Vercel](https://vercel.com/new/import?s=https://github.com/wisnusastra/makan-lahap)
+- **Vercel (Utama — Link Bio IG):** https://makan-lahap.vercel.app/
+- **GitHub Pages (Mirror/Cadangan):** https://wisnusastra.github.io/makan-lahap/
 
 ## Struktur File
 ```
