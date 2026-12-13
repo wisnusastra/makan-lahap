@@ -1,0 +1,1410 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Makan Lahap (@makanlahap.id) — Pilihan Lauk & Hidangan Spesial</title>
+  <meta name="description" content="Pilihan Lauk &amp; Hidangan Spesial dari dapur Makan Lahap (@makanlahap.id). Lihat Daftar Menu resmi &amp; pesan cepat langsung via WhatsApp." />
+  <meta name="theme-color" content="#FCF9EE" />
+  <link rel="icon" type="image/png" href="./assets/favicon.png" />
+  <link rel="apple-touch-icon" href="./assets/favicon.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Makan Lahap (@makanlahap.id) — Pilihan Lauk &amp; Hidangan Spesial" />
+  <meta property="og:description" content="Lihat Daftar Menu resmi Makan Lahap &amp; pesan cepat lauk favoritmu langsung via WhatsApp. Central Kitchen Rempoa, Ciputat Timur." />
+  <meta property="og:image" content="https://wisnusastra.github.io/makan-lahap/assets/og-cover.jpg" />
+  <meta property="og:locale" content="id_ID" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Makan Lahap (@makanlahap.id) — Pilihan Lauk &amp; Hidangan Spesial" />
+  <meta name="twitter:description" content="Lihat Daftar Menu resmi Makan Lahap &amp; pesan cepat langsung via WhatsApp." />
+  <meta name="twitter:image" content="https://wisnusastra.github.io/makan-lahap/assets/og-cover.jpg" />
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap');
+
+    :root {
+      --cream: #FCF9EE;
+      --cream-deep: #F5EDD6;
+      --gold: #C59341;
+      --gold-dark: #9E6F24;
+      --terracotta: #D94E3B;
+      --espresso: #3B2818;
+      --espresso-soft: #6B533E;
+      --border-warm: #E7D6B5;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--cream);
+      color: var(--espresso);
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    .font-serif-brand {
+      font-family: 'Playfair Display', Georgia, serif;
+    }
+
+    .bg-botanical-canvas {
+      background:
+        radial-gradient(circle at 18% 12%, rgba(197, 147, 65, 0.14) 0%, transparent 45%),
+        radial-gradient(circle at 85% 82%, rgba(217, 78, 59, 0.08) 0%, transparent 45%),
+        linear-gradient(180deg, #FCF9EE 0%, #F8F1DD 100%);
+    }
+
+    .glass-nav {
+      background: rgba(59, 40, 24, 0.88);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+    }
+
+    .warm-card {
+      background: rgba(255, 253, 247, 0.92);
+      border: 1.5px solid var(--border-warm);
+      box-shadow: 0 8px 24px -8px rgba(107, 83, 62, 0.14);
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
+    }
+
+    .avatar-ring {
+      box-shadow:
+        0 0 0 4px #FFFDF7,
+        0 0 0 6.5px var(--gold),
+        0 14px 28px -8px rgba(158, 111, 36, 0.28);
+    }
+
+    .social-btn {
+      transition: transform 0.18s ease, background-color 0.18s ease, border-color 0.18s ease;
+    }
+    .social-btn:hover {
+      transform: translateY(-2px);
+    }
+
+    .link-block {
+      background: rgba(255, 253, 247, 0.96);
+      border: 1.5px solid #C59341;
+      color: var(--espresso);
+      box-shadow: 0 6px 18px -6px rgba(107, 83, 62, 0.16);
+      transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease, background-color 0.18s ease;
+    }
+    .link-block:hover {
+      transform: translateY(-2px);
+      border-color: var(--terracotta);
+      box-shadow: 0 12px 24px -8px rgba(158, 111, 36, 0.28);
+      background: #FFFFFF;
+    }
+    .link-block:active {
+      transform: scale(0.985);
+    }
+
+    @keyframes subtleSway {
+      0%, 86%, 100% { transform: translateX(0); }
+      89% { transform: translateX(-3px) rotate(-0.35deg); }
+      92% { transform: translateX(3px) rotate(0.35deg); }
+      95% { transform: translateX(-2px) rotate(-0.2deg); }
+      98% { transform: translateX(1.5px) rotate(0.15deg); }
+    }
+    .link-sway {
+      animation: subtleSway 4.8s ease-in-out infinite;
+    }
+    .link-sway:hover {
+      animation: none;
+    }
+
+    .nav-tab {
+      position: relative;
+      padding: 0.25rem 0;
+      color: rgba(252, 249, 238, 0.72);
+      transition: color 0.18s ease;
+    }
+    .nav-tab:hover {
+      color: #FCF9EE;
+    }
+    .nav-tab.active {
+      color: #FCF9EE;
+    }
+    .nav-tab.active::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: -2px;
+      height: 2px;
+      border-radius: 9999px;
+      background-color: #E8C170;
+    }
+
+    .page-pill {
+      transition: all 0.16s ease;
+    }
+    .page-pill.active {
+      background-color: #D94E3B;
+      color: #FFFDF7;
+      border-color: #D94E3B;
+      box-shadow: 0 4px 12px -4px rgba(217, 78, 59, 0.45);
+    }
+
+    .pdf-page-card {
+      background: #FFFDF7;
+      border: 1.5px solid var(--border-warm);
+      box-shadow: 0 10px 28px -10px rgba(107, 83, 62, 0.22);
+      transition: transform 0.18s ease, border-color 0.18s ease;
+    }
+    .pdf-page-card:hover {
+      border-color: var(--gold);
+    }
+
+    .highlight-pulse {
+      animation: cardHighlight 1.1s ease;
+    }
+    @keyframes cardHighlight {
+      0% { box-shadow: 0 0 0 0 rgba(197, 147, 65, 0.55); }
+      50% { box-shadow: 0 0 0 8px rgba(197, 147, 65, 0.18); }
+      100% { box-shadow: 0 8px 24px -8px rgba(107, 83, 62, 0.14); }
+    }
+
+    .ornament {
+      pointer-events: none;
+      user-select: none;
+    }
+
+    .toast-enter {
+      animation: toastSlideUp 0.24s ease forwards;
+    }
+    @keyframes toastSlideUp {
+      from {
+        opacity: 0;
+        transform: translate(-50%, 14px);
+      }
+      to {
+        opacity: 1;
+        transform: translate(-50%, 0);
+      }
+    }
+
+    @media print {
+      body {
+        background: #FFFFFF !important;
+      }
+      header, footer, #homeView, #orderView, #infoDrawer, #infoDrawerBackdrop, #pdfLightbox, #toast, .no-print, .ornament {
+        display: none !important;
+      }
+      #menuView {
+        display: block !important;
+      }
+      .pdf-page-card {
+        box-shadow: none !important;
+        border: none !important;
+        page-break-after: always;
+      }
+      .pdf-page-card:last-of-type {
+        page-break-after: auto;
+      }
+    }
+  </style>
+</head>
+<body class="bg-botanical-canvas relative antialiased selection:bg-[#C59341]/25">
+
+  <!-- Decorative Watercolor Botanicals from PDF -->
+  <div class="fixed inset-0 overflow-hidden pointer-events-none z-0" aria-hidden="true">
+    <img
+      src="./assets/ornament-top-right.webp"
+      alt=""
+      class="ornament absolute -top-4 -right-6 w-40 sm:w-56 md:w-64 opacity-85 drop-shadow-sm"
+    />
+    <img
+      src="./assets/ornament-bottom-left.webp"
+      alt=""
+      class="ornament absolute -bottom-6 -left-6 w-40 sm:w-56 md:w-64 opacity-85 drop-shadow-sm"
+    />
+    <img
+      src="./assets/ornament-bottom-right.webp"
+      alt=""
+      class="ornament hidden sm:block absolute -bottom-4 -right-4 w-44 md:w-56 opacity-80 drop-shadow-sm"
+    />
+  </div>
+
+  <!-- Top Centered Navigation Bar (Lynk.id style) -->
+  <header class="sticky top-0 z-30 pt-3 px-4">
+    <div class="max-w-md mx-auto glass-nav text-[#FCF9EE] rounded-full px-4 py-2.5 flex items-center justify-between shadow-lg border border-[#C59341]/30">
+      <button
+        id="menuToggleBtn"
+        type="button"
+        aria-label="Buka info Makan Lahap"
+        class="w-9 h-9 rounded-full flex items-center justify-center hover:bg-white/10 active:scale-95 transition"
+      >
+        <i data-lucide="menu" class="w-5 h-5"></i>
+      </button>
+
+      <nav class="flex items-center gap-5 text-sm font-semibold tracking-wide">
+        <button
+          id="navHomeBtn"
+          type="button"
+          class="nav-tab active"
+        >
+          Home
+        </button>
+        <button
+          id="navMenuBtn"
+          type="button"
+          class="nav-tab"
+        >
+          Menu PDF
+        </button>
+        <button
+          id="navOrderBtn"
+          type="button"
+          class="nav-tab"
+        >
+          Pesan
+        </button>
+      </nav>
+
+      <button
+        id="shareTopBtn"
+        type="button"
+        aria-label="Bagikan tautan halaman"
+        class="w-9 h-9 rounded-full flex items-center justify-center hover:bg-white/10 active:scale-95 transition"
+      >
+        <i data-lucide="share-2" class="w-4 h-4"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- Main Single-Column Container -->
+  <main id="topAnchor" class="relative z-10 max-w-md mx-auto px-4 pt-8 pb-16 flex flex-col items-center">
+
+    <!-- HOME VIEW -->
+    <div id="homeView" class="w-full flex flex-col items-center">
+
+      <!-- Profile & Brand Header -->
+      <section class="w-full flex flex-col items-center text-center">
+        <!-- Circular Logo Avatar -->
+        <div class="w-28 h-28 sm:w-32 sm:h-32 rounded-full bg-[#FFFDF7] avatar-ring flex items-center justify-center p-3 overflow-hidden">
+          <img
+            src="./assets/logo.webp"
+            alt="Logo Makan Lahap"
+            class="w-full h-full object-contain"
+          />
+        </div>
+
+        <!-- Brand Title & Handle -->
+        <h1 class="mt-5 text-2xl sm:text-[26px] font-bold tracking-[0.18em] text-[#D94E3B] uppercase">
+          Makan Lahap
+        </h1>
+        <p class="mt-1 text-sm font-semibold text-[#9E6F24]">
+          @makanlahap.id
+        </p>
+
+        <!-- Tagline -->
+        <p class="mt-3 font-serif-brand text-base sm:text-lg text-[#3B2818] max-w-xs leading-snug">
+          Pilihan Lauk &amp; Hidangan Spesial
+        </p>
+
+        <!-- Decorative Divider (from PDF Cover) -->
+        <div class="mt-3.5 flex items-center gap-2" aria-hidden="true">
+          <span class="h-[1.5px] w-10 bg-[#C59341]/50 rounded-full"></span>
+          <span class="w-1.5 h-1.5 rounded-full bg-[#C59341]"></span>
+          <span class="h-[1.5px] w-10 bg-[#C59341]/50 rounded-full"></span>
+        </div>
+
+        <!-- Quick Social & Contact Icons Row -->
+        <div class="mt-5 flex items-center justify-center gap-3.5">
+          <a
+            href="https://instagram.com/makanlahap.id"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Instagram Makan Lahap"
+            class="social-btn w-11 h-11 rounded-full bg-[#FFFDF7] border border-[#C59341]/60 text-[#3B2818] hover:border-[#D94E3B] hover:text-[#D94E3B] flex items-center justify-center shadow-sm"
+          >
+            <i data-lucide="instagram" class="w-5 h-5"></i>
+          </a>
+          <a
+            href="https://wa.me/6289664601395"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="WhatsApp Makan Lahap"
+            class="social-btn w-11 h-11 rounded-full bg-[#FFFDF7] border border-[#C59341]/60 text-[#3B2818] hover:border-[#25D366] hover:text-[#1D9E4D] flex items-center justify-center shadow-sm"
+          >
+            <i data-lucide="message-circle" class="w-5 h-5"></i>
+          </a>
+          <a
+            href="https://www.google.com/maps/search/?api=1&query=Jl.+Garuda+1+No.4,+Rempoa,+Kec.+Ciputat+Tim.,+Kota+Tangerang+Selatan,+Banten+15412"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Lokasi Central Kitchen di Google Maps"
+            class="social-btn w-11 h-11 rounded-full bg-[#FFFDF7] border border-[#C59341]/60 text-[#3B2818] hover:border-[#C59341] hover:text-[#9E6F24] flex items-center justify-center shadow-sm"
+          >
+            <i data-lucide="map-pin" class="w-5 h-5"></i>
+          </a>
+        </div>
+      </section>
+
+      <!-- Main Link Blocks (Lynk.id style) -->
+      <section aria-label="Tautan Utama Makan Lahap" class="w-full mt-7 space-y-3">
+        <!-- 1. Daftar Menu (PDF) -->
+        <button
+          id="openMenuPreviewBtn"
+          type="button"
+          class="link-block link-sway w-full rounded-2xl p-2 pr-4 flex items-center gap-3.5 text-left group"
+        >
+          <div class="shrink-0 w-12 h-12 rounded-xl bg-[#D94E3B] text-[#FFFDF7] flex items-center justify-center shadow-sm">
+            <i data-lucide="book-open" class="w-5 h-5"></i>
+          </div>
+          <div class="min-w-0 flex-1">
+            <p class="text-sm sm:text-[15px] font-bold tracking-wide text-[#3B2818] uppercase">
+              Daftar Menu (PDF)
+            </p>
+            <p class="text-xs text-[#6B533E] truncate">
+              Lihat katalog menu resmi Makan Lahap (2 Halaman)
+            </p>
+          </div>
+          <i data-lucide="chevron-right" class="w-5 h-5 text-[#C59341] group-hover:translate-x-0.5 transition shrink-0"></i>
+        </button>
+
+        <!-- 2. Formulir Pesan Cepat ke WhatsApp -->
+        <button
+          id="openOrderFormBtn"
+          type="button"
+          class="link-block w-full rounded-2xl p-2 pr-4 flex items-center gap-3.5 text-left group"
+        >
+          <div class="shrink-0 w-12 h-12 rounded-xl bg-[#25854E] text-[#FFFDF7] flex items-center justify-center shadow-sm">
+            <i data-lucide="clipboard-list" class="w-5 h-5"></i>
+          </div>
+          <div class="min-w-0 flex-1">
+            <p class="text-sm sm:text-[15px] font-bold tracking-wide text-[#3B2818] uppercase">
+              Formulir Pesan Cepat
+            </p>
+            <p class="text-xs text-[#6B533E] truncate">
+              Pilih lauk &amp; kirim format order otomatis ke WA
+            </p>
+          </div>
+          <i data-lucide="chevron-right" class="w-5 h-5 text-[#C59341] group-hover:translate-x-0.5 transition shrink-0"></i>
+        </button>
+
+        <!-- 3. Chat Langsung WhatsApp -->
+        <a
+          href="https://wa.me/6289664601395?text=Halo%20Makan%20Lahap%2C%20saya%20mau%20tanya%20atau%20pesan%20menu."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="link-block w-full rounded-2xl p-2 pr-4 flex items-center gap-3.5 text-left group"
+        >
+          <div class="shrink-0 w-12 h-12 rounded-xl bg-[#25854E] text-[#FFFDF7] flex items-center justify-center shadow-sm">
+            <i data-lucide="message-circle" class="w-5 h-5"></i>
+          </div>
+          <div class="min-w-0 flex-1">
+            <p class="text-sm sm:text-[15px] font-bold tracking-wide text-[#3B2818] uppercase">
+              Pesan via WhatsApp
+            </p>
+            <p class="text-xs text-[#6B533E] truncate">
+              0896 6460 1395 • Info &amp; Pemesanan
+            </p>
+          </div>
+          <i data-lucide="external-link" class="w-4 h-4 text-[#C59341] group-hover:translate-x-0.5 transition shrink-0"></i>
+        </a>
+
+        <!-- 3. Instagram -->
+        <a
+          href="https://instagram.com/makanlahap.id"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="link-block w-full rounded-2xl p-2 pr-4 flex items-center gap-3.5 text-left group"
+        >
+          <div class="shrink-0 w-12 h-12 rounded-xl bg-[#C59341] text-[#FFFDF7] flex items-center justify-center shadow-sm">
+            <i data-lucide="instagram" class="w-5 h-5"></i>
+          </div>
+          <div class="min-w-0 flex-1">
+            <p class="text-sm sm:text-[15px] font-bold tracking-wide text-[#3B2818] uppercase">
+              Instagram Makan Lahap
+            </p>
+            <p class="text-xs text-[#6B533E] truncate">
+              @makanlahap.id • Update Menu &amp; Foto Hidangan
+            </p>
+          </div>
+          <i data-lucide="external-link" class="w-4 h-4 text-[#C59341] group-hover:translate-x-0.5 transition shrink-0"></i>
+        </a>
+
+        <!-- 4. Lokasi Central Kitchen -->
+        <button
+          id="scrollLocationBtn"
+          type="button"
+          class="link-block w-full rounded-2xl p-2 pr-4 flex items-center gap-3.5 text-left group"
+        >
+          <div class="shrink-0 w-12 h-12 rounded-xl bg-[#9E6F24] text-[#FFFDF7] flex items-center justify-center shadow-sm">
+            <i data-lucide="map-pin" class="w-5 h-5"></i>
+          </div>
+          <div class="min-w-0 flex-1">
+            <p class="text-sm sm:text-[15px] font-bold tracking-wide text-[#3B2818] uppercase">
+              Lokasi Central Kitchen
+            </p>
+            <p class="text-xs text-[#6B533E] truncate">
+              Rempoa, Ciputat Timur • Tangerang Selatan
+            </p>
+          </div>
+          <i data-lucide="arrow-down" class="w-4 h-4 text-[#C59341] group-hover:translate-y-0.5 transition shrink-0"></i>
+        </button>
+      </section>
+
+      <!-- Central Kitchen Location Card -->
+      <section id="centralKitchenSection" class="w-full mt-6">
+        <div id="centralKitchenCard" class="warm-card rounded-2xl p-4 sm:p-5">
+          <div class="flex items-start gap-3.5">
+            <div class="shrink-0 w-10 h-10 rounded-xl bg-[#C59341] text-[#FFFDF7] flex items-center justify-center shadow-sm mt-0.5">
+              <i data-lucide="map-pin" class="w-5 h-5"></i>
+            </div>
+            <div class="min-w-0 flex-1">
+              <div class="flex items-center gap-2 flex-wrap">
+                <span class="text-[11px] font-bold uppercase tracking-wider text-[#9E6F24] bg-[#C59341]/15 px-2.5 py-0.5 rounded-full">
+                  Central Kitchen
+                </span>
+              </div>
+              <p id="addressText" class="mt-2 text-sm leading-relaxed text-[#3B2818] font-medium">
+                Jl. Garuda 1 No.4, Rempoa, Kec. Ciputat Tim., Kota Tangerang Selatan, Banten 15412
+              </p>
+            </div>
+          </div>
+
+          <div class="mt-4 pt-3.5 border-t border-[#E7D6B5]/80 grid grid-cols-2 gap-2.5">
+            <a
+              href="https://www.google.com/maps/search/?api=1&query=Jl.+Garuda+1+No.4,+Rempoa,+Kec.+Ciputat+Tim.,+Kota+Tangerang+Selatan,+Banten+15412"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center justify-center gap-1.5 py-2.5 px-3 rounded-xl bg-[#C59341] hover:bg-[#B28133] text-[#FFFDF7] text-xs sm:text-sm font-semibold transition shadow-sm active:scale-[0.98]"
+            >
+              <i data-lucide="navigation" class="w-4 h-4"></i>
+              <span>Buka Maps</span>
+            </a>
+            <button
+              id="copyAddressBtn"
+              type="button"
+              class="inline-flex items-center justify-center gap-1.5 py-2.5 px-3 rounded-xl bg-[#FCF9EE] hover:bg-[#F5EDD6] border border-[#C59341]/60 text-[#3B2818] text-xs sm:text-sm font-semibold transition active:scale-[0.98]"
+            >
+              <i data-lucide="copy" class="w-4 h-4 text-[#9E6F24]"></i>
+              <span>Salin Alamat</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Strip -->
+      <section class="w-full mt-4">
+        <div class="warm-card rounded-2xl px-4 py-3 flex items-center justify-between gap-3 text-xs sm:text-sm">
+          <div class="flex items-center gap-2.5 text-[#6B533E] min-w-0">
+            <i data-lucide="phone" class="w-4 h-4 text-[#C59341] shrink-0"></i>
+            <span class="font-medium truncate">WhatsApp: <strong class="text-[#3B2818]">0896 6460 1395</strong></span>
+          </div>
+          <button
+            id="copyPhoneBtn"
+            type="button"
+            class="shrink-0 text-xs font-semibold text-[#9E6F24] hover:text-[#D94E3B] px-2.5 py-1 rounded-lg bg-[#C59341]/12 hover:bg-[#C59341]/20 transition"
+          >
+            Salin
+          </button>
+        </div>
+      </section>
+
+    </div>
+    <!-- END HOME VIEW -->
+
+    <!-- PDF MENU VIEW (Displays user's Menu_Makan_Lahap.pdf pages directly) -->
+    <div id="menuView" class="w-full hidden space-y-4">
+      <!-- Header Toolbar -->
+      <section class="no-print rounded-3xl bg-[#C59341] text-[#FFFDF7] p-4 sm:p-5 shadow-lg">
+        <div class="flex items-start justify-between gap-3">
+          <div>
+            <p class="text-[11px] font-bold uppercase tracking-[0.18em] text-[#FFFDF7]/85">
+              Daftar Menu Resmi
+            </p>
+            <h2 class="mt-1 font-serif-brand text-xl sm:text-2xl font-bold leading-tight">
+              Menu Makan Lahap
+            </h2>
+            <p class="mt-0.5 text-xs text-[#FFFDF7]/90">
+              Tap halaman untuk memperbesar • 2 Halaman PDF
+            </p>
+          </div>
+          <button
+            id="backToHomeFromMenuBtn"
+            type="button"
+            class="shrink-0 inline-flex items-center gap-1 px-3 py-1.5 rounded-xl bg-[#FFFDF7]/95 text-[#3B2818] text-xs font-semibold shadow-sm hover:bg-white transition active:scale-95"
+          >
+            <i data-lucide="arrow-left" class="w-3.5 h-3.5 text-[#D94E3B]"></i>
+            <span>Home</span>
+          </button>
+        </div>
+
+        <!-- Page Filter Controls -->
+        <div id="pdfPageFilterBar" class="mt-4 pt-3 border-t border-white/25 flex items-center justify-between gap-2 flex-wrap">
+          <div class="flex items-center gap-1.5">
+            <button type="button" data-page="all" class="page-pill active px-3 py-1.5 rounded-full text-xs font-semibold border border-white/40 bg-white/15 text-white">
+              Semua (2)
+            </button>
+            <button type="button" data-page="1" class="page-pill px-3 py-1.5 rounded-full text-xs font-semibold border border-white/40 bg-white/15 text-white hover:bg-white/25">
+              Hal. 1
+            </button>
+            <button type="button" data-page="2" class="page-pill px-3 py-1.5 rounded-full text-xs font-semibold border border-white/40 bg-white/15 text-white hover:bg-white/25">
+              Hal. 2
+            </button>
+          </div>
+          <button
+            id="printMenuPdfBtn"
+            type="button"
+            class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-[#3B2818]/85 hover:bg-[#3B2818] text-[#FCF9EE] text-xs font-semibold transition active:scale-95"
+          >
+            <i data-lucide="printer" class="w-3.5 h-3.5"></i>
+            <span>Simpan / Cetak</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- PDF Page 1: Cover -->
+      <article id="pdfPageCard1" class="pdf-page-card rounded-2xl overflow-hidden">
+        <div class="no-print px-3.5 py-2.5 bg-[#F5EDD6]/70 border-b border-[#E7D6B5] flex items-center justify-between">
+          <span class="text-xs font-bold text-[#9E6F24]">Halaman 1 — Sampul Menu</span>
+          <button
+            type="button"
+            data-zoom-page="1"
+            class="zoom-page-btn inline-flex items-center gap-1 text-xs font-semibold text-[#3B2818] hover:text-[#D94E3B] transition"
+          >
+            <i data-lucide="maximize-2" class="w-3.5 h-3.5"></i>
+            <span>Perbesar</span>
+          </button>
+        </div>
+        <button
+          type="button"
+          data-zoom-page="1"
+          aria-label="Perbesar Halaman 1 Menu Makan Lahap"
+          class="zoom-page-btn block w-full text-left cursor-zoom-in"
+        >
+          <img
+            src="./assets/menu-page-1.webp"
+            alt="Daftar Menu Makan Lahap - Halaman 1"
+            loading="lazy" decoding="async"
+            class="w-full h-auto block"
+          />
+        </button>
+      </article>
+
+      <!-- PDF Page 2: Daftar Menu -->
+      <article id="pdfPageCard2" class="pdf-page-card rounded-2xl overflow-hidden">
+        <div class="no-print px-3.5 py-2.5 bg-[#F5EDD6]/70 border-b border-[#E7D6B5] flex items-center justify-between">
+          <span class="text-xs font-bold text-[#9E6F24]">Halaman 2 — Daftar Menu Pilihan</span>
+          <button
+            type="button"
+            data-zoom-page="2"
+            class="zoom-page-btn inline-flex items-center gap-1 text-xs font-semibold text-[#3B2818] hover:text-[#D94E3B] transition"
+          >
+            <i data-lucide="maximize-2" class="w-3.5 h-3.5"></i>
+            <span>Perbesar</span>
+          </button>
+        </div>
+        <button
+          type="button"
+          data-zoom-page="2"
+          aria-label="Perbesar Halaman 2 Menu Makan Lahap"
+          class="zoom-page-btn block w-full text-left cursor-zoom-in"
+        >
+          <img
+            src="./assets/menu-page-2.webp"
+            alt="Daftar Menu Makan Lahap - Halaman 2"
+            loading="lazy" decoding="async"
+            class="w-full h-auto block"
+          />
+        </button>
+      </article>
+
+      <!-- Order CTA below PDF Menu -->
+      <section class="no-print warm-card rounded-2xl p-4 space-y-3">
+        <p class="text-xs text-[#6B533E] leading-relaxed">
+          Sudah pilih menu yang diinginkan? Langsung chat admin kami di WhatsApp <strong class="text-[#3B2818]">0896 6460 1395</strong> untuk cek ketersediaan &amp; pemesanan.
+        </p>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+          <button
+            id="openOrderFromPdfBtn"
+            type="button"
+            class="w-full inline-flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-[#D94E3B] hover:bg-[#BE3E2D] text-white text-sm font-semibold shadow-sm transition active:scale-[0.98]"
+          >
+            <i data-lucide="clipboard-list" class="w-4 h-4"></i>
+            <span>Isi Form Pesan</span>
+          </button>
+          <a
+            href="https://wa.me/6289664601395?text=Halo%20Makan%20Lahap%2C%20saya%20sudah%20lihat%20daftar%20menu%20dan%20mau%20pesan."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="w-full inline-flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-[#25854E] hover:bg-[#1E6E40] text-white text-sm font-semibold shadow-sm transition active:scale-[0.98]"
+          >
+            <i data-lucide="message-circle" class="w-4 h-4"></i>
+            <span>Chat Admin WA</span>
+          </a>
+        </div>
+      </section>
+    </div>
+    <!-- END PDF MENU VIEW -->
+
+    <!-- QUICK WHATSAPP ORDER FORM VIEW (Tahap 4) -->
+    <div id="orderView" class="w-full hidden space-y-4">
+      <!-- Header Banner -->
+      <section class="rounded-3xl bg-[#25854E] text-[#FFFDF7] p-4 sm:p-5 shadow-lg">
+        <div class="flex items-start justify-between gap-3">
+          <div>
+            <p class="text-[11px] font-bold uppercase tracking-[0.18em] text-[#FFFDF7]/85">
+              Order Cepat WhatsApp
+            </p>
+            <h2 class="mt-1 font-serif-brand text-xl sm:text-2xl font-bold leading-tight">
+              Formulir Pemesanan
+            </h2>
+            <p class="mt-0.5 text-xs text-[#FFFDF7]/90">
+              Pilih menu &amp; isi data, lalu kirim otomatis ke WA 0896 6460 1395
+            </p>
+          </div>
+          <button
+            id="backToHomeFromOrderBtn"
+            type="button"
+            class="shrink-0 inline-flex items-center gap-1 px-3 py-1.5 rounded-xl bg-[#FFFDF7]/95 text-[#3B2818] text-xs font-semibold shadow-sm hover:bg-white transition active:scale-95"
+          >
+            <i data-lucide="arrow-left" class="w-3.5 h-3.5 text-[#25854E]"></i>
+            <span>Home</span>
+          </button>
+        </div>
+      </section>
+
+      <form id="quickOrderForm" class="space-y-4" novalidate>
+        <!-- Step 1: Pilih Menu -->
+        <section class="warm-card rounded-2xl p-4 space-y-3">
+          <div class="flex items-center justify-between gap-2">
+            <div>
+              <h3 class="text-sm font-bold text-[#3B2818]">1. Pilih Menu &amp; Jumlah Porsi</h3>
+              <p class="text-xs text-[#6B533E]">Tap tombol + untuk menambahkan pilihan lauk</p>
+            </div>
+            <span id="totalPorsiBadge" class="shrink-0 text-xs font-bold px-2.5 py-1 rounded-full bg-[#C59341]/15 text-[#9E6F24]">
+              0 porsi
+            </span>
+          </div>
+
+          <div id="orderMenuList" class="space-y-3 pt-1"></div>
+
+          <div class="pt-2 border-t border-[#E7D6B5]/80 flex items-center justify-between text-xs">
+            <button
+              id="openPdfFromOrderBtn"
+              type="button"
+              class="font-semibold text-[#9E6F24] hover:text-[#D94E3B] inline-flex items-center gap-1 transition"
+            >
+              <i data-lucide="book-open" class="w-3.5 h-3.5"></i>
+              <span>Lihat PDF Menu</span>
+            </button>
+            <button
+              id="resetOrderQtyBtn"
+              type="button"
+              class="font-semibold text-[#6B533E] hover:text-[#D94E3B] transition"
+            >
+              Reset Pilihan
+            </button>
+          </div>
+        </section>
+
+        <!-- Step 2: Data Pemesan & Pengiriman -->
+        <section class="warm-card rounded-2xl p-4 space-y-3.5">
+          <h3 class="text-sm font-bold text-[#3B2818]">2. Data Pemesan</h3>
+
+          <div>
+            <label for="orderNameInput" class="block text-xs font-semibold text-[#6B533E] mb-1">
+              Nama Lengkap <span class="text-[#D94E3B]">*</span>
+            </label>
+            <input
+              id="orderNameInput"
+              type="text"
+              required
+              placeholder="Contoh: Budi Santoso"
+              class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-[#E7D6B5] focus:border-[#C59341] focus:outline-none text-sm text-[#3B2818]"
+            />
+          </div>
+
+          <div class="grid grid-cols-2 gap-2.5">
+            <div>
+              <label for="orderDateInput" class="block text-xs font-semibold text-[#6B533E] mb-1">
+                Tanggal (Opsional)
+              </label>
+              <input
+                id="orderDateInput"
+                type="date"
+                class="w-full px-3 py-2.5 rounded-xl bg-white border border-[#E7D6B5] focus:border-[#C59341] focus:outline-none text-xs sm:text-sm text-[#3B2818]"
+              />
+            </div>
+            <div>
+              <label for="orderTimeInput" class="block text-xs font-semibold text-[#6B533E] mb-1">
+                Jam (Opsional)
+              </label>
+              <input
+                id="orderTimeInput"
+                type="time"
+                class="w-full px-3 py-2.5 rounded-xl bg-white border border-[#E7D6B5] focus:border-[#C59341] focus:outline-none text-xs sm:text-sm text-[#3B2818]"
+              />
+            </div>
+          </div>
+
+          <!-- Delivery / Pickup Toggle -->
+          <div>
+            <span class="block text-xs font-semibold text-[#6B533E] mb-1.5">Metode Pengambilan</span>
+            <div class="grid grid-cols-2 gap-2" id="deliveryMethodGroup">
+              <button
+                type="button"
+                data-method="Diantar"
+                class="method-btn py-2.5 px-3 rounded-xl text-xs font-semibold border border-[#C59341] bg-[#C59341] text-white transition"
+              >
+                Diantar ke Alamat
+              </button>
+              <button
+                type="button"
+                data-method="Ambil Sendiri"
+                class="method-btn py-2.5 px-3 rounded-xl text-xs font-semibold border border-[#E7D6B5] bg-white text-[#3B2818] hover:border-[#C59341] transition"
+              >
+                Ambil di Central Kitchen
+              </button>
+            </div>
+          </div>
+
+          <div id="deliveryAddressWrap">
+            <label for="orderAddressInput" class="block text-xs font-semibold text-[#6B533E] mb-1">
+              Alamat Pengiriman
+            </label>
+            <textarea
+              id="orderAddressInput"
+              rows="2"
+              placeholder="Tulis alamat lengkap / patokan pengiriman..."
+              class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-[#E7D6B5] focus:border-[#C59341] focus:outline-none text-sm text-[#3B2818] resize-none"
+            ></textarea>
+          </div>
+
+          <div>
+            <label for="orderNotesInput" class="block text-xs font-semibold text-[#6B533E] mb-1">
+              Catatan Tambahan (Opsional)
+            </label>
+            <textarea
+              id="orderNotesInput"
+              rows="2"
+              placeholder="Misal: sambal dipisah, tidak pedas, dll."
+              class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-[#E7D6B5] focus:border-[#C59341] focus:outline-none text-sm text-[#3B2818] resize-none"
+            ></textarea>
+          </div>
+        </section>
+
+        <!-- Validation Error Banner -->
+        <div id="orderErrorMsg" class="hidden rounded-xl bg-[#D94E3B]/12 border border-[#D94E3B]/40 px-3.5 py-2.5 text-xs font-semibold text-[#B83B2A]"></div>
+
+        <!-- Step 3: Live Preview & Submit -->
+        <section class="warm-card rounded-2xl p-4 space-y-3">
+          <div class="flex items-center justify-between">
+            <h3 class="text-xs font-bold uppercase tracking-wider text-[#9E6F24]">Pratinjau Pesan WhatsApp</h3>
+            <button
+              id="copyOrderTextBtn"
+              type="button"
+              class="text-xs font-semibold text-[#9E6F24] hover:text-[#D94E3B] inline-flex items-center gap-1 transition"
+            >
+              <i data-lucide="copy" class="w-3.5 h-3.5"></i>
+              <span>Salin Teks</span>
+            </button>
+          </div>
+          <pre id="waPreviewBox" class="whitespace-pre-wrap font-sans text-xs leading-relaxed text-[#3B2818] bg-[#FCF9EE] border border-[#E7D6B5] rounded-xl p-3 max-h-48 overflow-y-auto"></pre>
+
+          <button
+            id="submitOrderWaBtn"
+            type="submit"
+            class="w-full inline-flex items-center justify-center gap-2 py-3.5 px-4 rounded-xl bg-[#25854E] hover:bg-[#1E6E40] text-white text-sm font-bold shadow-md transition active:scale-[0.98]"
+          >
+            <i data-lucide="send" class="w-4 h-4"></i>
+            <span>Kirim Pesanan ke WhatsApp</span>
+          </button>
+        </section>
+      </form>
+    </div>
+    <!-- END QUICK WHATSAPP ORDER FORM VIEW -->
+
+    <!-- Footer -->
+    <footer class="mt-10 text-center">
+      <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#FFFDF7]/90 border border-[#E7D6B5] text-xs text-[#6B533E] shadow-sm">
+        <span class="font-bold tracking-wider text-[#D94E3B]">MAKAN LAHAP</span>
+        <span aria-hidden="true">•</span>
+        <span>@makanlahap.id</span>
+      </div>
+    </footer>
+  </main>
+
+  <!-- Fullscreen PDF Lightbox Modal -->
+  <div
+    id="pdfLightbox"
+    role="dialog"
+    aria-modal="true"
+    aria-label="Pratinjau Penuh Menu PDF"
+    class="fixed inset-0 z-50 bg-[#23170D]/92 backdrop-blur-sm hidden flex flex-col"
+  >
+    <div class="px-4 py-3 flex items-center justify-between text-[#FCF9EE] border-b border-white/15 shrink-0">
+      <div class="flex items-center gap-2">
+        <span id="lightboxPageLabel" class="text-xs sm:text-sm font-semibold">Halaman 1 / 2</span>
+      </div>
+      <div class="flex items-center gap-2">
+        <button
+          id="lightboxPrevBtn"
+          type="button"
+          aria-label="Halaman sebelumnya"
+          class="w-9 h-9 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center transition"
+        >
+          <i data-lucide="chevron-left" class="w-4 h-4"></i>
+        </button>
+        <button
+          id="lightboxNextBtn"
+          type="button"
+          aria-label="Halaman berikutnya"
+          class="w-9 h-9 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center transition"
+        >
+          <i data-lucide="chevron-right" class="w-4 h-4"></i>
+        </button>
+        <button
+          id="lightboxZoomBtn"
+          type="button"
+          aria-label="Ubah pembesaran"
+          class="px-3 h-9 rounded-full bg-white/10 hover:bg-white/20 text-xs font-semibold transition"
+        >
+          150%
+        </button>
+        <button
+          id="closeLightboxBtn"
+          type="button"
+          aria-label="Tutup tampilan penuh"
+          class="w-9 h-9 rounded-full bg-[#D94E3B] hover:bg-[#B83B2A] flex items-center justify-center transition"
+        >
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
+    </div>
+    <div id="lightboxScrollArea" class="flex-1 overflow-auto p-4 flex items-start justify-center">
+      <img
+        id="lightboxImg"
+        src="./assets/menu-page-1.webp"
+        alt="Menu Makan Lahap"
+        class="max-w-full sm:max-w-xl w-full h-auto rounded-xl shadow-2xl transition-all duration-200"
+      />
+    </div>
+  </div>
+
+  <!-- Slide-over Info Drawer (for Hamburger Menu) -->
+  <div id="infoDrawerBackdrop" class="fixed inset-0 z-40 bg-[#3B2818]/45 backdrop-blur-sm hidden" aria-hidden="true"></div>
+  <aside
+    id="infoDrawer"
+    aria-label="Informasi Makan Lahap"
+    class="fixed top-0 left-0 bottom-0 z-50 w-72 max-w-[85vw] bg-[#FCF9EE] border-r border-[#E7D6B5] shadow-2xl transform -translate-x-full transition-transform duration-200 ease-out flex flex-col"
+  >
+    <div class="p-4 border-b border-[#E7D6B5] flex items-center justify-between bg-[#F5EDD6]/60">
+      <div class="flex items-center gap-2.5">
+        <img
+          src="./assets/logo.webp"
+          alt="Logo Makan Lahap"
+          class="w-9 h-9 rounded-full bg-white p-1 border border-[#C59341]/50 object-contain"
+        />
+        <div>
+          <p class="text-sm font-bold tracking-wider text-[#D94E3B]">MAKAN LAHAP</p>
+          <p class="text-xs text-[#6B533E]">@makanlahap.id</p>
+        </div>
+      </div>
+      <button
+        id="closeDrawerBtn"
+        type="button"
+        aria-label="Tutup panel info"
+        class="w-8 h-8 rounded-full flex items-center justify-center text-[#6B533E] hover:bg-[#E7D6B5]/50 transition"
+      >
+        <i data-lucide="x" class="w-4 h-4"></i>
+      </button>
+    </div>
+
+    <div class="p-4 space-y-4 text-sm text-[#3B2818] flex-1 overflow-y-auto">
+      <div>
+        <h2 class="text-xs font-bold uppercase tracking-wider text-[#9E6F24]">Tentang Kami</h2>
+        <p class="mt-1.5 text-[#6B533E] leading-relaxed">
+          Pilihan Lauk &amp; Hidangan Spesial dari dapur Makan Lahap. Hubungi kami melalui WhatsApp atau Instagram untuk informasi dan pemesanan.
+        </p>
+      </div>
+
+      <div class="pt-3 border-t border-[#E7D6B5]">
+        <h2 class="text-xs font-bold uppercase tracking-wider text-[#9E6F24]">Central Kitchen</h2>
+        <p class="mt-1.5 text-[#3B2818] leading-relaxed">
+          Jl. Garuda 1 No.4, Rempoa, Kec. Ciputat Tim., Kota Tangerang Selatan, Banten 15412
+        </p>
+      </div>
+
+      <div class="pt-3 border-t border-[#E7D6B5] space-y-2">
+        <h2 class="text-xs font-bold uppercase tracking-wider text-[#9E6F24]">Kontak Resmi</h2>
+        <a
+          href="https://wa.me/6289664601395"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="flex items-center gap-2.5 py-2 px-3 rounded-xl bg-white border border-[#E7D6B5] hover:border-[#C59341] transition"
+        >
+          <i data-lucide="message-circle" class="w-4 h-4 text-[#1D9E4D]"></i>
+          <span class="font-medium">0896 6460 1395</span>
+        </a>
+        <a
+          href="https://instagram.com/makanlahap.id"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="flex items-center gap-2.5 py-2 px-3 rounded-xl bg-white border border-[#E7D6B5] hover:border-[#C59341] transition"
+        >
+          <i data-lucide="instagram" class="w-4 h-4 text-[#D94E3B]"></i>
+          <span class="font-medium">@makanlahap.id</span>
+        </a>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Toast Notification -->
+  <div
+    id="toast"
+    role="status"
+    aria-live="polite"
+    class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 hidden px-4 py-2.5 rounded-full bg-[#3B2818] text-[#FCF9EE] text-xs sm:text-sm font-medium shadow-xl border border-[#C59341]/40 whitespace-nowrap"
+  ></div>
+
+  <script>
+    (function () {
+      if (window.lucide) {
+        window.lucide.createIcons();
+      }
+
+      const drawer = document.getElementById('infoDrawer');
+      const backdrop = document.getElementById('infoDrawerBackdrop');
+      const menuToggleBtn = document.getElementById('menuToggleBtn');
+      const closeDrawerBtn = document.getElementById('closeDrawerBtn');
+      const navHomeBtn = document.getElementById('navHomeBtn');
+      const navMenuBtn = document.getElementById('navMenuBtn');
+      const shareTopBtn = document.getElementById('shareTopBtn');
+      const openMenuPreviewBtn = document.getElementById('openMenuPreviewBtn');
+      const backToHomeFromMenuBtn = document.getElementById('backToHomeFromMenuBtn');
+      const scrollLocationBtn = document.getElementById('scrollLocationBtn');
+      const centralKitchenSection = document.getElementById('centralKitchenSection');
+      const centralKitchenCard = document.getElementById('centralKitchenCard');
+      const copyAddressBtn = document.getElementById('copyAddressBtn');
+      const copyPhoneBtn = document.getElementById('copyPhoneBtn');
+      const homeView = document.getElementById('homeView');
+      const menuView = document.getElementById('menuView');
+      const pdfPageFilterBar = document.getElementById('pdfPageFilterBar');
+      const pdfPageCard1 = document.getElementById('pdfPageCard1');
+      const pdfPageCard2 = document.getElementById('pdfPageCard2');
+      const printMenuPdfBtn = document.getElementById('printMenuPdfBtn');
+      const pdfLightbox = document.getElementById('pdfLightbox');
+      const lightboxImg = document.getElementById('lightboxImg');
+      const lightboxPageLabel = document.getElementById('lightboxPageLabel');
+      const lightboxPrevBtn = document.getElementById('lightboxPrevBtn');
+      const lightboxNextBtn = document.getElementById('lightboxNextBtn');
+      const lightboxZoomBtn = document.getElementById('lightboxZoomBtn');
+      const closeLightboxBtn = document.getElementById('closeLightboxBtn');
+      const toastEl = document.getElementById('toast');
+
+      const ADDRESS_TEXT = 'Jl. Garuda 1 No.4, Rempoa, Kec. Ciputat Tim., Kota Tangerang Selatan, Banten 15412';
+      const PHONE_TEXT = '089664601395';
+      const PDF_PAGES = [
+        './assets/menu-page-1.webp',
+        './assets/menu-page-2.webp'
+      ];
+
+      let currentLightboxPage = 1;
+      let isZoomedIn = false;
+      let toastTimer = null;
+
+      function showToast(message) {
+        toastEl.textContent = message;
+        toastEl.classList.remove('hidden', 'toast-enter');
+        void toastEl.offsetWidth;
+        toastEl.classList.add('toast-enter');
+        if (toastTimer) clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => {
+          toastEl.classList.add('hidden');
+        }, 2400);
+      }
+
+      function copyToClipboard(text, successMsg) {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(
+            () => showToast(successMsg),
+            () => fallbackCopy(text, successMsg)
+          );
+        } else {
+          fallbackCopy(text, successMsg);
+        }
+      }
+
+      function fallbackCopy(text, successMsg) {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try {
+          document.execCommand('copy');
+          showToast(successMsg);
+        } catch (err) {
+          showToast('Gagal menyalin otomatis');
+        }
+        document.body.removeChild(ta);
+      }
+
+      const navOrderBtn = document.getElementById('navOrderBtn');
+      const orderView = document.getElementById('orderView');
+      const openOrderFormBtn = document.getElementById('openOrderFormBtn');
+      const openOrderFromPdfBtn = document.getElementById('openOrderFromPdfBtn');
+      const backToHomeFromOrderBtn = document.getElementById('backToHomeFromOrderBtn');
+      const openPdfFromOrderBtn = document.getElementById('openPdfFromOrderBtn');
+      const orderMenuList = document.getElementById('orderMenuList');
+      const totalPorsiBadge = document.getElementById('totalPorsiBadge');
+      const resetOrderQtyBtn = document.getElementById('resetOrderQtyBtn');
+      const quickOrderForm = document.getElementById('quickOrderForm');
+      const orderNameInput = document.getElementById('orderNameInput');
+      const orderDateInput = document.getElementById('orderDateInput');
+      const orderTimeInput = document.getElementById('orderTimeInput');
+      const deliveryMethodGroup = document.getElementById('deliveryMethodGroup');
+      const deliveryAddressWrap = document.getElementById('deliveryAddressWrap');
+      const orderAddressInput = document.getElementById('orderAddressInput');
+      const orderNotesInput = document.getElementById('orderNotesInput');
+      const orderErrorMsg = document.getElementById('orderErrorMsg');
+      const waPreviewBox = document.getElementById('waPreviewBox');
+      const copyOrderTextBtn = document.getElementById('copyOrderTextBtn');
+
+      const ORDER_CATALOG = [
+        {
+          category: 'Aneka Ayam',
+          items: [
+            { id: 'ayam-teriyaki', name: 'Ayam Teriyaki' },
+            { id: 'chicken-katsu', name: 'Chicken Katsu' },
+            { id: 'ayam-pop', name: 'Ayam Pop' },
+            { id: 'ayam-lengkuas', name: 'Ayam Lengkuas' }
+          ]
+        },
+        {
+          category: 'Aneka Seafood',
+          items: [
+            { id: 'udang-saos-mentega', name: 'Udang Saos Mentega' },
+            { id: 'udang-brokoli', name: 'Udang Brokoli' },
+            { id: 'ikan-dori', name: 'Ikan Dori' },
+            { id: 'sambal-cumi-balado', name: 'Sambal Cumi Balado' },
+            { id: 'oseng-kerang', name: 'Oseng Kerang' }
+          ]
+        },
+        {
+          category: 'Aneka Sayur',
+          items: [
+            { id: 'capcay-bakso', name: 'Capcay Bakso' }
+          ]
+        }
+      ];
+
+      const orderQuantities = {};
+      let deliveryMethod = 'Diantar';
+
+      function setActiveTab(tab) {
+        homeView.classList.toggle('hidden', tab !== 'home');
+        menuView.classList.toggle('hidden', tab !== 'menu');
+        orderView.classList.toggle('hidden', tab !== 'order');
+        navHomeBtn.classList.toggle('active', tab === 'home');
+        navMenuBtn.classList.toggle('active', tab === 'menu');
+        navOrderBtn.classList.toggle('active', tab === 'order');
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+
+      function getSelectedItems() {
+        const selected = [];
+        ORDER_CATALOG.forEach((group) => {
+          group.items.forEach((item) => {
+            const qty = orderQuantities[item.id] || 0;
+            if (qty > 0) selected.push({ name: item.name, qty: qty });
+          });
+        });
+        return selected;
+      }
+
+      function buildWaOrderMessage() {
+        const nama = orderNameInput.value.trim() || '-';
+        const tanggal = orderDateInput.value;
+        const jam = orderTimeInput.value;
+        const alamat = orderAddressInput.value.trim();
+        const catatan = orderNotesInput.value.trim();
+        const selected = getSelectedItems();
+
+        const lines = [
+          'Halo *Makan Lahap*, saya mau pesan:',
+          ''
+        ];
+
+        if (selected.length > 0) {
+          lines.push('*Daftar Pesanan:*');
+          selected.forEach((it) => {
+            lines.push('- ' + it.name + ' x ' + it.qty);
+          });
+        } else {
+          lines.push('*Daftar Pesanan:* (belum memilih menu)');
+        }
+
+        lines.push('');
+        lines.push('*Nama:* ' + nama);
+        if (tanggal || jam) {
+          lines.push('*Waktu:* ' + [tanggal, jam].filter(Boolean).join(' '));
+        }
+        lines.push('*Metode:* ' + (deliveryMethod === 'Diantar' ? 'Diantar' : 'Ambil di Central Kitchen (Rempoa)'));
+        if (deliveryMethod === 'Diantar' && alamat) {
+          lines.push('*Alamat:* ' + alamat);
+        }
+        if (catatan) {
+          lines.push('*Catatan:* ' + catatan);
+        }
+        lines.push('');
+        lines.push('Mohon info total & ketersediaannya ya. Terima kasih!');
+        return lines.join('\n');
+      }
+
+      function renderOrderMenu() {
+        let totalQty = 0;
+        ORDER_CATALOG.forEach((group) => {
+          group.items.forEach((item) => {
+            totalQty += orderQuantities[item.id] || 0;
+          });
+        });
+        totalPorsiBadge.textContent = totalQty + ' porsi';
+
+        orderMenuList.innerHTML = ORDER_CATALOG.map((group) => {
+          const rows = group.items.map((item) => {
+            const qty = orderQuantities[item.id] || 0;
+            const activeRowClass = qty > 0 ? 'border-[#C59341] bg-[#FFFDF7]' : 'border-[#E7D6B5]/80 bg-white/80';
+            return (
+              '<div class="flex items-center justify-between gap-2 px-3 py-2 rounded-xl border ' + activeRowClass + '">' +
+                '<span class="text-xs sm:text-sm font-medium text-[#3B2818] truncate">' + item.name + '</span>' +
+                '<div class="flex items-center gap-2 shrink-0">' +
+                  '<button type="button" data-qty-id="' + item.id + '" data-delta="-1" aria-label="Kurangi ' + item.name + '" ' +
+                    'class="w-7 h-7 rounded-lg border border-[#E7D6B5] bg-[#FCF9EE] hover:bg-[#F5EDD6] text-[#3B2818] font-bold text-sm flex items-center justify-center transition ' + (qty === 0 ? 'opacity-40' : '') + '">-</button>' +
+                  '<span class="w-5 text-center text-xs sm:text-sm font-bold text-[#3B2818]">' + qty + '</span>' +
+                  '<button type="button" data-qty-id="' + item.id + '" data-delta="1" aria-label="Tambah ' + item.name + '" ' +
+                    'class="w-7 h-7 rounded-lg bg-[#C59341] hover:bg-[#B28133] text-white font-bold text-sm flex items-center justify-center transition">+</button>' +
+                '</div>' +
+              '</div>'
+            );
+          }).join('');
+          return (
+            '<div>' +
+              '<p class="text-[11px] font-bold uppercase tracking-wider text-[#9E6F24] mb-1.5">' + group.category + '</p>' +
+              '<div class="space-y-1.5">' + rows + '</div>' +
+            '</div>'
+          );
+        }).join('');
+
+        waPreviewBox.textContent = buildWaOrderMessage();
+      }
+
+      function openDrawer() {
+        drawer.classList.remove('-translate-x-full');
+        backdrop.classList.remove('hidden');
+      }
+
+      function closeDrawer() {
+        drawer.classList.add('-translate-x-full');
+        backdrop.classList.add('hidden');
+      }
+
+      function updateLightboxView() {
+        lightboxImg.src = PDF_PAGES[currentLightboxPage - 1];
+        lightboxImg.alt = 'Daftar Menu Makan Lahap - Halaman ' + currentLightboxPage;
+        lightboxPageLabel.textContent = 'Halaman ' + currentLightboxPage + ' / 2';
+        lightboxPrevBtn.classList.toggle('opacity-40', currentLightboxPage === 1);
+        lightboxNextBtn.classList.toggle('opacity-40', currentLightboxPage === 2);
+        if (isZoomedIn) {
+          lightboxImg.classList.remove('max-w-full', 'sm:max-w-xl');
+          lightboxImg.style.width = '145%';
+          lightboxImg.style.maxWidth = '920px';
+          lightboxZoomBtn.textContent = '100%';
+        } else {
+          lightboxImg.style.width = '';
+          lightboxImg.style.maxWidth = '';
+          lightboxImg.classList.add('max-w-full', 'sm:max-w-xl');
+          lightboxZoomBtn.textContent = '150%';
+        }
+      }
+
+      function openLightbox(pageNum) {
+        currentLightboxPage = pageNum;
+        isZoomedIn = false;
+        updateLightboxView();
+        pdfLightbox.classList.remove('hidden');
+      }
+
+      function closeLightbox() {
+        pdfLightbox.classList.add('hidden');
+      }
+
+      menuToggleBtn.addEventListener('click', openDrawer);
+      closeDrawerBtn.addEventListener('click', closeDrawer);
+      backdrop.addEventListener('click', closeDrawer);
+
+      navHomeBtn.addEventListener('click', () => setActiveTab('home'));
+      navMenuBtn.addEventListener('click', () => setActiveTab('menu'));
+      openMenuPreviewBtn.addEventListener('click', () => setActiveTab('menu'));
+      backToHomeFromMenuBtn.addEventListener('click', () => setActiveTab('home'));
+      navOrderBtn.addEventListener('click', () => setActiveTab('order'));
+      openOrderFormBtn.addEventListener('click', () => setActiveTab('order'));
+      openOrderFromPdfBtn.addEventListener('click', () => setActiveTab('order'));
+      backToHomeFromOrderBtn.addEventListener('click', () => setActiveTab('home'));
+      openPdfFromOrderBtn.addEventListener('click', () => setActiveTab('menu'));
+
+      orderMenuList.addEventListener('click', (e) => {
+        const btn = e.target.closest('button[data-qty-id]');
+        if (!btn) return;
+        const id = btn.getAttribute('data-qty-id');
+        const delta = parseInt(btn.getAttribute('data-delta'), 10);
+        const next = Math.max(0, (orderQuantities[id] || 0) + delta);
+        orderQuantities[id] = next;
+        orderErrorMsg.classList.add('hidden');
+        renderOrderMenu();
+      });
+
+      resetOrderQtyBtn.addEventListener('click', () => {
+        Object.keys(orderQuantities).forEach((k) => { orderQuantities[k] = 0; });
+        renderOrderMenu();
+        showToast('Pilihan menu direset');
+      });
+
+      deliveryMethodGroup.addEventListener('click', (e) => {
+        const btn = e.target.closest('button[data-method]');
+        if (!btn) return;
+        deliveryMethod = btn.getAttribute('data-method');
+        deliveryMethodGroup.querySelectorAll('button[data-method]').forEach((b) => {
+          const isSelected = b === btn;
+          b.classList.toggle('bg-[#C59341]', isSelected);
+          b.classList.toggle('text-white', isSelected);
+          b.classList.toggle('border-[#C59341]', isSelected);
+          b.classList.toggle('bg-white', !isSelected);
+          b.classList.toggle('text-[#3B2818]', !isSelected);
+          b.classList.toggle('border-[#E7D6B5]', !isSelected);
+        });
+        deliveryAddressWrap.classList.toggle('hidden', deliveryMethod !== 'Diantar');
+        waPreviewBox.textContent = buildWaOrderMessage();
+      });
+
+      [orderNameInput, orderDateInput, orderTimeInput, orderAddressInput, orderNotesInput].forEach((el) => {
+        el.addEventListener('input', () => {
+          orderErrorMsg.classList.add('hidden');
+          waPreviewBox.textContent = buildWaOrderMessage();
+        });
+      });
+
+      copyOrderTextBtn.addEventListener('click', () => {
+        copyToClipboard(buildWaOrderMessage(), 'Format pesanan disalin');
+      });
+
+      quickOrderForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const selected = getSelectedItems();
+        const nama = orderNameInput.value.trim();
+        if (selected.length === 0) {
+          orderErrorMsg.textContent = 'Pilih minimal 1 menu terlebih dahulu sebelum mengirim pesanan.';
+          orderErrorMsg.classList.remove('hidden');
+          orderErrorMsg.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          return;
+        }
+        if (!nama) {
+          orderErrorMsg.textContent = 'Mohon isi Nama Lengkap terlebih dahulu.';
+          orderErrorMsg.classList.remove('hidden');
+          orderNameInput.focus();
+          return;
+        }
+        orderErrorMsg.classList.add('hidden');
+        const msg = buildWaOrderMessage();
+        const waUrl = 'https://wa.me/6289664601395?text=' + encodeURIComponent(msg);
+        window.open(waUrl, '_blank', 'noopener,noreferrer');
+        showToast('Membuka WhatsApp Makan Lahap...');
+      });
+
+      renderOrderMenu();
+
+      scrollLocationBtn.addEventListener('click', () => {
+        centralKitchenSection.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        centralKitchenCard.classList.remove('highlight-pulse');
+        void centralKitchenCard.offsetWidth;
+        centralKitchenCard.classList.add('highlight-pulse');
+      });
+
+      pdfPageFilterBar.addEventListener('click', (e) => {
+        const btn = e.target.closest('button[data-page]');
+        if (!btn) return;
+        const page = btn.getAttribute('data-page');
+        pdfPageFilterBar.querySelectorAll('button[data-page]').forEach((b) => {
+          b.classList.toggle('active', b === btn);
+        });
+        pdfPageCard1.classList.toggle('hidden', page === '2');
+        pdfPageCard2.classList.toggle('hidden', page === '1');
+      });
+
+      document.querySelectorAll('.zoom-page-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const p = parseInt(btn.getAttribute('data-zoom-page'), 10) || 1;
+          openLightbox(p);
+        });
+      });
+
+      lightboxPrevBtn.addEventListener('click', () => {
+        if (currentLightboxPage > 1) {
+          currentLightboxPage = 1;
+          updateLightboxView();
+        }
+      });
+
+      lightboxNextBtn.addEventListener('click', () => {
+        if (currentLightboxPage < 2) {
+          currentLightboxPage = 2;
+          updateLightboxView();
+        }
+      });
+
+      lightboxZoomBtn.addEventListener('click', () => {
+        isZoomedIn = !isZoomedIn;
+        updateLightboxView();
+      });
+
+      closeLightboxBtn.addEventListener('click', closeLightbox);
+      pdfLightbox.addEventListener('click', (e) => {
+        if (e.target === pdfLightbox || e.target.id === 'lightboxScrollArea') {
+          closeLightbox();
+        }
+      });
+
+      printMenuPdfBtn.addEventListener('click', () => {
+        pdfPageCard1.classList.remove('hidden');
+        pdfPageCard2.classList.remove('hidden');
+        window.print();
+      });
+
+      shareTopBtn.addEventListener('click', () => {
+        const shareUrl = window.location.href.startsWith('http')
+          ? window.location.href
+          : 'https://instagram.com/makanlahap.id';
+        if (navigator.share) {
+          navigator.share({
+            title: 'Makan Lahap (@makanlahap.id)',
+            text: 'Pilihan Lauk & Hidangan Spesial — Makan Lahap',
+            url: shareUrl
+          }).catch(() => {});
+        } else {
+          copyToClipboard(shareUrl, 'Tautan Makan Lahap disalin');
+        }
+      });
+
+      copyAddressBtn.addEventListener('click', () => {
+        copyToClipboard(ADDRESS_TEXT, 'Alamat Central Kitchen disalin');
+      });
+
+      copyPhoneBtn.addEventListener('click', () => {
+        copyToClipboard(PHONE_TEXT, 'Nomor WhatsApp disalin');
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') {
+          closeDrawer();
+          closeLightbox();
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
